@@ -127,7 +127,7 @@ export const CuteSurprise: React.FC = () => {
                   </span>
 
                   {/* 3D Canvas */}
-                  <RoseBouquet3D modelPath="/models/bouquet-rose-red/source/rose-bouquet-red.glb" />
+                  <RoseBouquet3D />
 
                   {/* Touch/drag hint */}
                   <div className="absolute bottom-2.5 inset-x-0 flex justify-center pointer-events-none z-20">

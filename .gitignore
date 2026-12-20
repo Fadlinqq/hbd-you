@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Local backups & verification outputs
+*.zip
+screenshots/
+/penjaga-hati.mp3
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
